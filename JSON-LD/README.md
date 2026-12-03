@@ -3,21 +3,23 @@ Schema.org JSON-LD as a metadata format provides not only a rich interoperable s
 This folder contains the minimum requirements and several more examples of the Schema.org JSON-LD metadata for RCOs. The choice of field names in schema.org and the supplementary vocabularies used are based on the current guidelines for expressing datasets on schema.org, where relevant, which is maintained by the ESIP Schema-Dot-Org Cluster (https://www.esipfed.org/collaboration-areas/schema-org/).
 
 # Required Fields  
-The minimum metadata fields required for RCOs are primarily based on the metadata fields required by DataCite (https://datacite-metadata-schema.readthedocs.io/en/latest/, currently v4.7) and their mapping into Schema.org. We add the description and license fields based on the strong recommendation to do so in DataCite's documentation and elsewhere and the substantial benefit the fields lend to discoverability and reusability. These fields include:
+The minimum metadata fields required for RCOs are primarily based on the metadata fields required by DataCite (https://datacite-metadata-schema.readthedocs.io/en/latest/, currently v4.7) and their mapping into Schema.org. We add the description and license fields based on the strong recommendation to do so in DataCite's documentation and elsewhere and the substantial benefit the fields lend to discoverability and reusability. The primary purpose of an RCO is to redirect a citation to the RCO to be attributed to the artifacts the RCO cites. Therefore, the "**citation**" field is also required with at minimum the URLs to the cited items. 
+
+These fields include:
 - name
 - creator/name
 - datePublished
 - publisher/name
 - description
 - license
+- citation/@id
 
 Best Practices:
 - The creator/name should be written in family_name, given_name format, e.g., "Charpy, Antoine;". See DataCite's documentation for more details.
 - The publisher name should be identical to the name included in the ROR.org or similar directory for organizations, if a corresponding entry exists.
 - The description should be between 50 and 2000 characters.
 - The license should be the URL to the SPDX entry for the desired license, e.g., https://spdx.org/licenses/CC-BY-4.0.html.
-
-The primary purpose of an RCO is to redirect a citation to the RCO to be attributed to the artifacts the RCO cites. Therefore, the "**citation**" field is also required with at minimum the URLs to the cited items. Ideally, these will be DOIs or other globally unique persistent identifiers for the artifacts.
+- The citation/@id link should be a DOI if possible.
 
 To enable machine actionability, a few additional metadata fields are required with standard values. See the examples for details.
 
