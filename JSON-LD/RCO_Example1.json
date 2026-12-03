@@ -1,0 +1,312 @@
+{
+  "@context": {
+    "@vocab": "http://schema.org/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@id": "https://doi.org/example_RCO_doi",
+  "@type": "Collection",
+  "additionaltype": "ResearchCitationObject",
+  "alternateName": "Research Citation Object Example 1",
+  "creator": {
+    "@list": [
+      {
+        "@id": "https://orcid.org/0000-0003-0875-2023",
+        "@type": "Person",       
+        "affiliation": [{
+          "@id": "https://ror.org/04xbq1n92",
+          "@type": "Organization",
+          "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "https://registry.identifiers.org/registry/ror",
+            "url": "https://ror.org/04xbq1n92",
+            "value": "ror:04xbq1n92"
+          },
+          "name": "Data Integration and Services for Heliophysics"
+        },
+        {
+          "@id": "https://ror.org/02qskvh78",
+          "@type": "Organization",
+          "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "https://registry.identifiers.org/registry/ror",
+            "url": "https://ror.org/02qskvh78",
+            "value": "ror:02qskvh78"
+          },
+          "name": "University of Maryland, Baltimore County"
+        }],
+        "familyName": "Ringuette",
+        "givenName": "Rebecca A.", 
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/orcid",
+          "url": "https://orcid.org/0000-0003-0875-2023",
+          "value": "orcid:0000-0003-0875-2023"
+        },        
+        "name": "Ringuette, Rebecca A."
+      },
+      {
+        "@id": "https://ror.org/02qskvh78",
+        "@type": "Organization",
+        "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "https://registry.identifiers.org/registry/ror",
+            "url": "https://ror.org/02qskvh78",
+            "value": "ror:02qskvh78"
+        },
+        "name": "Data Integration and Services for Heliophysics"
+      }
+    ]
+  },
+  "datePublished": "2026-07-07",
+  "description": "This RCO contains the identifiers of the resources cited in support of a research publication concerning the effect of space weather on asteroid, using physical samples of asteroid Bennu 101955 collected by the OSIRIS-REx NASA mission. Other examples of items are pulled from DataCite documentation. This example uses the 'Cites' relationType to indicate which items the citation to the RCO should be transferred to.",
+  "funding": [
+    {
+      "@id": "https://cordis.europa.eu/project/rcn/100180_en.html",
+      "@type": "MonetaryGrant",
+      "funder": {
+         "@id": "https://doi.org/10.13039/501100000780",
+         "@type": "Organization",
+         "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "https://registry.identifiers.org/registry/doi",
+            "url": "https://doi.org/10.13039/501100000780",
+            "value": "doi:10.13039/501100000780"
+         },            
+         "name": "European Commission"
+      },
+      "identifier": "282625",
+      "name": "MOTivational strength of ecosystem services and alternative ways to express the value of BIOdiversity"
+    },
+    {
+      "@type": "MonetaryGrant",
+      "funder": {
+         "@id": "https://ror.org/04cr1bk24",
+         "@type": "Organization",
+         "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "https://registry.identifiers.org/registry/ror",
+            "url": "https://ror.org/04cr1bk24",
+            "value": "ror:04cr1bk24"
+         },            
+         "name": "NASA Planetary Science"
+      }
+    }
+  ],
+  "keywords": [
+    {
+       "@id": "http://astrothesaurus.org/uat/2037",
+       "@type": "DefinedTerm",
+       "inDefinedTermSet": {
+         "@id": "https://astrothesaurus.org/",
+         "@type": "DefinedTermSet",
+         "name": "Unified Astronomy Thesaurus",
+         "url": "https://astrothesaurus.org/"
+       },
+       "name": "Space Weather",
+       "url": "http://astrothesaurus.org/uat/2037",
+       "termCode": "2037"
+     },  	
+    {
+       "@id": "http://astrothesaurus.org/uat/72",
+       "@type": "DefinedTerm",
+       "inDefinedTermSet": {
+         "@id": "https://astrothesaurus.org/",
+         "@type": "DefinedTermSet",
+         "name": "Unified Astronomy Thesaurus",
+         "url": "https://astrothesaurus.org/"
+       },
+       "name": "Space Science",
+       "url": "http://astrothesaurus.org/uat/72",
+       "termCode": "72"
+     },
+     "Bennu 101955"
+   ],
+  "license": "https://spdx.org/licenses/CC0-1.0.html",
+  "name": "RCO Example 1",
+  "publisher": {
+    "@type": "Organization",
+    "identifier": {
+      "@id": "https://ror.org/02qskvh78",
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/ror",
+      "url": "https://ror.org/02qskvh78",
+      "value": "ror:02qskvh78"
+    },
+    "name": "Data Integration and Services for Heliophysics"
+  },
+  "@reverse": {
+  	"citation": [
+      {
+        "@id": "https://doi.org/10.1038/s41586-024-08495-6",
+        "@type": "ScholarlyArticle"
+      }
+    ]
+  },
+  "citation": {
+    "@list": [
+      {
+        "@id": "https://doi.org/10.60707/1rzw-qe89",
+        "@type": "Dataset"
+      },
+      {
+        "@id": "https://doi.org/10.60707/a094-9a72",
+        "@type": "Dataset"
+      },
+      {
+        "@id": "https://doi.org/10.60707/gy8c-9d52",
+        "@type": "Dataset"
+      },
+      {
+        "@id": "https://doi.org/10.60707/jcjz-hj74",
+        "@type": "Dataset"
+      },
+      {
+        "@id": "https://doi.org/10.60707/0jpr-0h30",
+        "@type": "Dataset"
+      },
+      {
+        "@id": "https://doi.org/10.60707/advk-cb29",
+        "@type": "Dataset"
+      },
+      {
+        "@id": "https://doi.org/10.60707/fcak-xb49",
+        "@type": "Dataset"
+      },
+      {
+        "@id": "https://doi.org/10.60707/8xfb-en58",
+        "@type": "Dataset"
+      },
+      {
+        "@id": "https://doi.org/10.60707/vq38-8757",
+        "@type": "Dataset"
+      },      
+      {
+        "@id": "https://doi.org/10.60707/8ght-re38",
+        "@type": "Dataset"
+      },  
+      {
+        "@id": "https://doi.org/10.60707/y51y-zz73",
+        "@type": "Dataset"
+      },
+      {
+        "@id": "https://doi.org/10.60707/f22m-w734",
+        "@type": "Dataset"
+      },
+      {
+        "@id": "https://doi.org/10.60707/ny54-wk53",
+        "@type": "Dataset"
+      },
+      {
+        "@id": "https://doi.org/10.60707/024w-0n44",
+        "@type": "Dataset"
+      },
+      {
+        "@id": "https://doi.org/10.60707/20t1-bd63",
+        "@type": "Dataset"
+      },
+      {
+        "@id": "https://doi.org/10.60707/45vh-wg74",
+        "@type": "Dataset"
+      },
+      {
+        "@id": "https://doi.org/10.60707/3092-eg50",
+        "@type": "Dataset"
+      },
+      {
+        "@id": "https://doi.org/10.60707/mkcc-f147",
+        "@type": "Dataset"
+      },
+      {
+        "@id": "https://doi.org/10.60707/x6p7-h914",
+        "@type": "Dataset"
+      },   
+      {
+        "@id": "https://doi.org/10.60707/h8an-w035",
+        "@type": "Dataset"
+      },  
+      {
+        "@id": "https://doi.org/10.60707/bf3r-8y63",
+        "@type": "Dataset"
+      },  
+      {
+        "@id": "https://doi.org/10.60707/e45z-h516",
+        "@type": "Dataset"
+      },  
+      {
+        "@id": "https://doi.org/10.60707/h2f3-bc75",
+        "@type": "Dataset"
+      },  
+      {
+        "@id": "https://doi.org/10.60707/cfga-5d80",
+        "@type": "Dataset"
+      },  
+      {
+        "@id": "https://doi.org/10.60707/zx53-g532",
+        "@type": "Dataset"
+      },  
+      {
+        "@id": "https://doi.org/10.60707/jcfw-sw85",
+        "@type": "Dataset"
+      },  
+      {
+        "@id": "https://doi.org/10.60707/k9w9-yr62",
+        "@type": "Dataset"
+      },  
+      {
+        "@id": "https://doi.org/10.60707/e8p9-pq12",
+        "@type": "Dataset"
+      }, 
+      {
+        "@id": "https://doi.org/10.60707/r92q-df07",
+        "@type": "Dataset"
+      },  
+      {
+        "@id": "https://doi.org/10.60707/16s3-e583",
+        "@type": "Dataset"
+      },  
+      {
+        "@id": "https://doi.org/10.60707/g2wy-1303",
+        "@type": "Dataset"
+      },  
+      {
+        "@id": "https://doi.org/10.60707/htk9-f770",
+        "@type": "Dataset"
+      },  
+      {
+        "@id": "https://doi.org/10.60707/wb46-ex15",
+        "@type": "Dataset"
+      },  
+      {
+        "@id": "https://doi.org/10.5281/zenodo.4667771",
+        "@type": [
+        	"SoftwareSourceCode",
+            "SoftwareApplication"
+        ]
+      },  
+      {
+        "@id": "https://raid.org/10.26259/5c43ca8f"
+      }       
+    ]
+  },
+  "spatialCoverage": [
+    {
+      "@type": "Place",
+      "name": "Asteroid Belt" 
+    },
+    {
+      "@type": "Place",
+      "name": "Solar System"     
+    }
+  ],
+  "subjectOf": {
+    "@id": "https://www.example_landingpage_withRCOmetadata.json",
+    "@type": "DataDownload",
+    "additionalType": "dcat:CatalogRecord",
+    "dcterms:conformsTo": "https://www.rcoschema.org/v1.0/jsonld",
+    "encodingFormat": "application/ld+json",
+    "name": "RCOv1.0"
+  },
+  "temporalCoverage": "2020-10-20/2021-05-10.",
+  "version": "1.0"
+}
