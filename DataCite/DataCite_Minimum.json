@@ -7,8 +7,8 @@
     "bibtex": "misc",
     "citeproc": "???",
     "schemaOrg": "Collection",
-    "resourceType": "",
-    "resourceTypeGeneral": "ResearchCitationObject"
+    "resourceType": "ResearchCitationObject",
+    "resourceTypeGeneral": "Collection"
   },
   "creators": [
     {
