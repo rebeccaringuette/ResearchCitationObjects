@@ -1,0 +1,401 @@
+{
+  "id": "",
+  "doi": "10.48322/RCO_Example1",
+  "url": "landing_page_url_example",
+  "types": {
+    "ris": "???",
+    "bibtex": "misc",
+    "citeproc": "???",
+    "schemaOrg": "Collection",
+    "resourceType": "ResearchCitationObject",
+    "resourceTypeGeneral": "Collection"
+  },
+  "creators": [
+    {
+      "name": "Ringuette, Rebecca A.",
+      "nameType": "Personal",
+      "givenName": "Rebecca A.",
+      "familyName": "Ringuette",
+      "affiliation": [
+      {
+        "affiliationIdentifier": "https://ror.org/04xbq1n92",
+        "affiliationIdentifierScheme": "ROR",
+        "name": "Data Integration and Services for Heliophysics",
+        "schemeUri": "https://ror.org/"
+      },
+      {
+        "affiliationIdentifier": "https://ror.org/02qskvh78",
+        "affiliationIdentifierScheme": "ROR",
+        "name": "University of Maryland, Baltimore County",
+        "schemeUri": "https://ror.org/"
+      }],
+      "nameIdentifiers": [
+      {
+        "schemeUri": "https://orcid.org",
+        "nameIdentifier": "https://orcid.org/0000-0003-0875-2023",
+        "nameIdentifierScheme": "ORCID"
+      }]
+    },
+    {
+      "name": "Data Integration and Services for Heliophysics",
+      "nameType": "Organizational",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://ror.org",
+          "nameIdentifier": "https://ror.org/04xbq1n92",
+          "nameIdentifierScheme": "ROR",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "lang": "en",
+      "title": "RCO Example 1"
+    },
+    {
+      "lang": "en",
+      "title": "Research Citation Object Example 1",
+      "titleType": "AlternativeTitle"
+    }
+  ],
+  "publisher": {
+    "name": "Data Integration and Services for Heliophysics",
+    "publisherIdentifier": "https://ror.org/04xbq1n92",
+    "publisherIdentifierScheme": "ROR",
+    "schemeUri": "https://ror.org/",
+    "lang": "en"
+  },
+  "publicationYear": "2026",
+  "subjects": [
+    {
+      "subject": "Space Weather",
+      "schemeUri": "https://astrothesaurus.org/",
+      "valueUri": "http://astrothesaurus.org/uat/2037",
+      "subjectScheme": "Unified Astronomy Thesaurus",
+      "classificationCode": "2037",
+      "lang": "en"
+    },
+    {
+      "subject": "Asteroids",
+      "schemeUri": "https://astrothesaurus.org/",
+      "valueUri": "http://astrothesaurus.org/uat/72",
+      "subjectScheme": "Space Science",
+      "classificationCode": "72",
+      "lang": "en"
+    },
+    {
+      "subject": "Bennu 101955",
+      "lang": "en"
+    } 
+  ],
+  "dates": [
+    {
+      "date": "2020-10-20/2021-05-10",
+      "dateType": "Coverage"
+    }
+  ],
+  "language": "en",
+  "version": "1.0",
+  "rightsList": [
+    {
+      "lang": "en",
+      "rights": "Creative Commons Zero v1.0 Universal",
+      "rightsUri": "https://spdx.org/licenses/CC0-1.0.html",
+      "schemeUri": "https://spdx.org/licenses/",
+      "rightsIdentifier": "cc0-1.0",
+      "rightsIdentifierScheme": "SPDX"
+    }
+  ],
+  "descriptions": [
+    {
+      "lang": "en",
+      "description": "This RCO contains the identifiers of the resources cited in support of a research publication concerning the effect of space weather on asteroid, using physical samples of asteroid Bennu 101955 collected by the OSIRIS-REx NASA mission. Other examples of items are pulled from DataCite documentation. This example uses the 'Cites' relationType to indicate which items the citation to the RCO should be transferred to.",
+      "descriptionType": "Abstract"
+    }
+  ],
+  "geoLocations": [
+    {
+      "geoLocationPlace": "Asteroid Belt"
+    },
+    {
+      "geoLocationPlace": "Solar System"
+    }
+  ],
+  "fundingReferences": [
+    {
+      "awardUri": "https://cordis.europa.eu/project/rcn/100180_en.html",
+      "awardTitle": "MOTivational strength of ecosystem services and alternative ways to express the value of BIOdiversity",
+      "funderName": "European Commission",
+      "awardNumber": "282625",
+      "funderIdentifier": "https://doi.org/10.13039/501100000780",
+      "funderIdentifierType": "Crossref Funder ID"
+    },
+    {
+      "funderName": "NASA Planetary Science",
+      "funderIdentifier": "https://ror.org/04cr1bk24",
+      "funderIdentifierType": "ROR"
+    }
+  ],
+  "relatedIdentifiers": [
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/1rzw-qe89",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/a094-9a72",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/gy8c-9d52",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/jcjz-hj74",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/0jpr-0h30",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/advk-cb29",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/fcak-xb49",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/8xfb-en58",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },    
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/vq38-8757",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },   
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/8ght-re38",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },   
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/y51y-zz73",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },   
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/f22m-w734",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },   
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/ny54-wk53",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },   
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/024w-0n44",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },   
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/20t1-bd63",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },   
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/45vh-wg74",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },   
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/3092-eg50",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },   
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/mkcc-f147",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },   
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/x6p7-h914",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },   
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/h8an-w035",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },   
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/bf3r-8y63",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },     
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/e45z-h516",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },  
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/h2f3-bc75",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },      
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/cfga-5d80",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },  
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/zx53-g532",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },  
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/jcfw-sw85",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },  
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/k9w9-yr62",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },  
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/e8p9-pq12",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },  
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/r92q-df07",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },  
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/16s3-e583",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },  
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/g2wy-1303",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },  
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/htk9-f770",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },  
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.60707/wb46-ex15",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },   
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.5281/zenodo.4667771",
+      "resourceTypeGeneral": "Software",
+      "relatedIdentifierType": "DOI"
+    }, 
+    {
+      "relationType": "IsCitedBy",
+      "relatedIdentifier": "https://doi.org/10.1038/s41586-024-08495-6",
+      "resourceTypeGeneral": "JournalArticle",
+      "relatedIdentifierType": "DOI"
+    },      
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "ark:/13030/tqb3kh97gh8w",
+      "relatedIdentifierType": "ARK"
+    }, 
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "10013/epic.10033",
+      "resourceTypeGeneral": "",
+      "relatedIdentifierType": "Handle"
+    }, 
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "IECUR0097",
+      "resourceTypeGeneral": "",
+      "relatedIdentifierType": "IGSN"
+    }, 
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "RRID:SCR_014641",
+      "resourceTypeGeneral": "",
+      "relatedIdentifierType": "RRID"
+    }, 
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "swh:1:cnt:94a9ed024d3859793618152ea559a168bbcbb5e2",
+      "resourceTypeGeneral": "Software",
+      "relatedIdentifierType": "SWHID"
+    }, 
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://raid.org/10.26259/5c43ca8f",
+      "resourceTypeGeneral": "",
+      "relatedIdentifierType": "RAiD"
+    }, 
+    {
+      "schemeUri": "https://www.rcoschema.org/v1.0/jsonld",
+      "schemeType": "ld+json",
+      "relationType": "HasMetadata",
+      "relatedIdentifier": "https://www.example_landingpage_withRCOmetadata.json",
+      "relatedIdentifierType": "URL",
+      "relatedMetadataScheme": "RCOv1.0"
+    }
+  ],
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "providerId": "nasasmd",
+  "clientId": "heliophy.spdf",
+  "agency": "datacite",
+  "state": "draft"
+}
