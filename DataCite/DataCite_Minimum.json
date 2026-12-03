@@ -1,0 +1,84 @@
+{
+  "id": "",
+  "doi": "https://doi.org/example_RCO_doi",
+  "url": "https://example.com/99152/URIforTheMetadata",
+  "types": {
+    "ris": "???",
+    "bibtex": "misc",
+    "citeproc": "???",
+    "schemaOrg": "Collection",
+    "resourceType": "",
+    "resourceTypeGeneral": "ResearchCitationObject"
+  },
+  "creators": [
+    {
+      "name": "Ringuette, Rebecca A.",
+      "nameType": "Personal",
+      "givenName": "Rebecca A.",
+      "familyName": "Ringuette"
+    },
+    {
+      "name": "Research Data Alliance, CCO working group",
+      "nameType": "Organizational"
+    }
+  ],
+  "titles": [
+    {
+      "lang": "en",
+      "title": "Minimal example of a research citation object with three linked digital objects."
+    }
+  ],
+  "publisher": {
+    "name": "Data Integration and Services for Heliophysics",
+    "lang": "en"
+  },
+  "publicationYear": "2026",
+  "language": "en",
+  "rightsList": [
+    {
+      "lang": "en",
+      "rights": "Creative Commons Attribution 4.0 International",
+      "rightsUri": "https://spdx.org/licenses/CC-BY-4.0.html",
+      "schemeUri": "https://spdx.org/licenses/",
+      "rightsIdentifier": "CC-BY-4.0",
+      "rightsIdentifierScheme": "SPDX"
+    }
+  ],
+  "descriptions": [
+    {
+      "lang": "en",
+      "description": "Example description of the research citation object.",
+      "descriptionType": "Abstract"
+    }
+  ],
+  "relatedIdentifiers": [
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://github.com/rebeccaringuette/SPASELists",
+      "relatedIdentifierType": "URL"
+    },
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.48322/6cfb-rq65",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://spase-metadata.org/SMWG/Instrument/MMS/4/HotPlasmaCompositionAnalyzer.html",
+      "relatedIdentifierType": "URL"
+    },
+    {
+      "schemeUri": "https://w3id.org/cdif/complexCitation/0.1",
+      "schemeType": "ld+json",
+      "relationType": "HasMetadata",
+      "relatedIdentifier": "https://example.com/99152/URIforTheMetadata.json",
+      "relatedIdentifierType": "URL",
+      "relatedMetadataScheme": "ResearchCitationObject"
+    }    
+  ],
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "providerId": "nasasmd",
+  "clientId": "heliophy.spdf",
+  "agency": "datacite",
+  "state": "draft"
+}
