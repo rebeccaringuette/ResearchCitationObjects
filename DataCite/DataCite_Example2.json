@@ -1,0 +1,294 @@
+{
+  "id": "",
+  "doi": "10.48322/RCO_Example1",
+  "url": "landing_page_url_example",
+  "types": {
+    "ris": "???",
+    "bibtex": "misc",
+    "citeproc": "???",
+    "schemaOrg": "Collection",
+    "resourceType": "ResearchCitationObject",
+    "resourceTypeGeneral": "Collection"
+  },
+  "creators": [
+    {
+      "name": "IPCC Data Distribution Centre",
+      "nameType": "Organizational",
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Stockhause, Martina",
+      "nameType": "Personal",
+      "givenName": "Martina",
+      "familyName": "Stockhause",
+      "contributorType": "Editor",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0001-6636-4972",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    },
+    {
+      "name": "Stockhause, Martina",
+      "nameType": "Personal",
+      "givenName": "Martina",
+      "familyName": "Stockhause",
+      "contributorType": "ContactPerson",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0001-6636-4972",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    }  
+  ],
+  "titles": [
+    {
+      "lang": "en",
+      "title": "CMIP6 input data usage information for IPCC WGI AR6 figure 9.15"
+    }
+  ],
+  "publisher": {
+    "name": "Zenodo",
+    "lang": "en"
+  },
+  "publicationYear": "2025",
+  "subjects": [
+    {
+      "subject": "IPCC AR6",
+      "lang": "en"      
+    }, 
+    {
+      "subject": "IPCC WGI AR6",
+      "lang": "en"      
+    },    
+    {
+      "subject": "IPCC DDC",
+      "lang": "en"      
+    }, 
+    {
+      "subject": "climate",
+      "lang": "en"      
+    }, 
+    {
+      "subject": "provenance",
+      "lang": "en"      
+    }, 
+    {
+      "subject": "complex citation",
+      "lang": "en"      
+    }, 
+    {
+      "subject": "CMIP6",
+      "lang": "en"      
+    }, 
+    {
+      "subject": "Coupled Model Intercomparison Project Phase 6",
+      "lang": "en"      
+    }, 
+    {
+      "subject": "Sixth Assessment Report",
+      "lang": "en"      
+    }, 
+    {
+      "subject": "WGI",
+      "lang": "en"      
+    }, 
+    {
+      "subject": "Physical Science Basis",
+      "lang": "en"      
+    }, 
+    {
+      "subject": "figure 9.15",
+      "lang": "en"
+    } 
+  ],
+  "dates": [
+    {
+      "date": "2020-10-20/2021-05-10",
+      "dateType": "Coverage"
+    }
+  ],
+  "language": "en",
+  "version": "20250306",
+  "rightsList": [
+    {
+      "lang": "en",
+      "rights": "Creative Commons Zero v1.0 Universal",
+      "rightsUri": "https://spdx.org/licenses/CC0-1.0.html",
+      "schemeUri": "https://spdx.org/licenses/",
+      "rightsIdentifier": "cc0-1.0",
+      "rightsIdentifierScheme": "SPDX"
+    }
+  ],
+  "dates": [
+    {
+      "date": "2025-03-06",
+      "dateType": "Created"
+    }
+  ],  
+  "descriptions": [
+    {
+      "lang": "en",
+      "description": "The record contains information on input dataset usage and citation information from the WCRP Coupled Model Intercomparison Project Phase 6 (CMIP6) for the generation of figure 9.15 of the Sixth Assessment Report of Working Group I of the Intergovernmental Panel on Climate Change (IPCC AR6 WGI). CMIP6 data that were used as input to this figure follow the Data Reference Syntax. Persistent Identifiers (PIDs) for data identification (provenance) are available for individual datasets as Handle IDs. DOIs for data citation are available on the following dataset collections: CMIP6 DOIs contain all datasets provided by an Earth System model to a CMIP6 experiment. The data subsets of CMIP6 dataset collections used in the IPCC AR6 WGI have DOIs at this granularity of a model contribution to an experiment. The AR6 subset DOIs are included because they reside in a long-term preservation archive hosted by the IPCC Data Distribution Centre (DDC).\n\nThe uploaded human-readable csv file provides a list of datasets/Handle IDs used for the generation of this figure grouped by the corresponding dataset collections they belong to. The machine-actionable json-ld file describes the record as Complex Citation Object (see Agarwal et al., 2024, https://doi.org/10.5281/zenodo.14106602) in a preliminary standard, using the following vocabulary to specify the different functions of the contained Linked Digital Objects: Credit (input dataset collection to be cited/to which credit is to be assigned), Provenance (dataset contributing information to the generation of the DataProduct), archivedAt (dataset collection with long-term preservation), DigitalDocument (referenced papers containing further information), DataProduct (generated final dataset), ImageObject (visualization of the DataProduct), SoftwareSourceCode (software applied to generate the DataProduct), Chapter (IPCC AR6 WGI chapter in which the DataProduct is used/referenced).\n\nUse and cite this record when referring to the generation of IPCC WGI AR6 figure 9.15.",
+      "descriptionType": "Abstract"
+    }
+  ],
+  "relatedIdentifiers": [
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.26050/WDCC/AR6.C6CMARTEhi",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.26050/WDCC/AR6.C6CMAWAWMhi",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://hdl.handle.net/21.14100/067361c2-efb8-3014-85d1-cc4fff6ab7f9",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "Handle"
+    },
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://hdl.handle.net/21.14100/102fd91a-4d54-3636-8142-b2d56c2e0b5c",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "Handle"
+    },
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://hdl.handle.net/21.14100/2fe80400-0a16-36db-8b7b-ad9c3e483413",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "Handle"
+    },
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.26050/WDCC/AR6.C6CMAWAE1hi",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.26050/WDCC/AR6.C6CMBCBCMhi",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.26050/WDCC/AR6.C6CMBCBEhi",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },    
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.26050/WDCC/AR6.C6CMCAMCC0hi",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },   
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.26050/WDCC/AR6.C6CMCASCE0hi",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },   
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.26050/WDCC/AR6.C6CMCASFFhi",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },   
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.26050/WDCC/AR6.C6CMCASFGOhi",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },   
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.26050/WDCC/AR6.C6SPUAMUs245",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.5281/zenodo.7684260",
+      "resourceTypeGeneral": "Other",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.5194/gmd-9-1937-2016",
+      "resourceTypeGeneral": "JournalArticle",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "https://doi.org/10.5281/zenodo.14106602",
+      "resourceTypeGeneral": "Other",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "References",
+      "relatedIdentifier": "https://digital.csic.es/handle/10261/xxxxx",
+      "resourceTypeGeneral": "Software",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "IsDerivedFrom",
+      "relatedIdentifier": "https://doi.org/10.5281/zenodo.14986528",
+      "resourceTypeGeneral": "Collection",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "HasPart",
+      "relatedIdentifier": "https://www.ipcc.ch/report/ar6/wg1/figures/chapter-9/figure-9-15",
+      "resourceTypeGeneral": "Image",
+      "relatedIdentifierType": "URL"
+    },    
+    {
+      "relationType": "HasPart",
+      "relatedIdentifier": "https://doi.org/10.5281/zenodo.5217365",
+      "resourceTypeGeneral": "Software",
+      "relatedIdentifierType": "DOI"
+    }, 
+    {
+      "relationType": "HasPart",
+      "relatedIdentifier": "https://github.com/IPCC-WG1/Chapter-9/tree/v.1.0/Plotting_code_and_data/Fig9_15_Antarctic_SI",
+      "resourceTypeGeneral": "Software",
+      "relatedIdentifierType": "URL"
+    },
+    {
+      "relationType": "HasPart",
+      "relatedIdentifier": "https://doi.org/10.5285/65c832a5eeda4ed7a9b0a8af6cf5058d",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "DOI"
+    },    
+    {
+      "relationType": "IsCitedBy",
+      "relatedIdentifier": "https://doi.org/10.1017/9781009157896.011",
+      "resourceTypeGeneral": "BookChapter",
+      "relatedIdentifierType": "DOI"
+    },      
+    {
+      "schemeUri": "https://www.rcoschema.org/v1.0/jsonld",
+      "schemeType": "ld+json",
+      "relationType": "HasMetadata",
+      "relatedIdentifier": "https://zenodo.org/records/14986528",
+      "relatedIdentifierType": "URL",
+      "relatedMetadataScheme": "RCOv1.0"
+    }
+  ],
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "providerId": "",
+  "clientId": "",
+  "agency": "datacite",
+  "state": "draft"
+}
