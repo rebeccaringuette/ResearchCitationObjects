@@ -1,0 +1,539 @@
+{
+    "@context": {
+      "@vocab": "https://schema.org/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "prov": "http://www.w3.org/ns/prov#"
+    },
+    "@id": "https://doi.org/10.5281/zenodo.14986528",
+    "@type": "Collection",
+    "additionalType": "ResearchCitationObject",
+	"creator": {
+	  "@type": "Organization",
+	  "name": "IPCC Data Distribution Centre",
+      "parentOrganization": {
+      	"@id": "https://ror.org/02x228738",
+        "@type": "Organization",
+        "identifier": {
+        	"@type": "PropertyValue",
+            "propertyID": "https://registry.identifiers.org/registry/ror",
+            "url": "https://ror.org/02x228738",
+            "value": "ror:02x228738"            
+        },
+        "name": "Intergovernmental Panel on Climate Change"
+      }
+    },
+    "contributor": {
+	  "@list": [
+	    {
+          "@id": "https://datacite-metadata-schema.readthedocs.io/en/4.7/appendices/appendix-1/contributorType/#editor",
+          "@type": [
+          	"Role",
+            "DefinedTerm"
+          ],
+          "contributor": {
+            "@id": "https://orcid.org/0000-0001-6636-4972",
+            "@type": "Person",
+            "name": "Martina Stockhause",
+            "givenName": "Martina",
+            "familyName": "Stockhause",
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "https://registry.identifiers.org/registry/orcid",
+              "url": "https://orcid.org/0000-0001-6636-4972",
+              "value": "orcid:0000-0001-6636-4972"            
+            },
+            "url": "https://orcid.org/0000-0001-6636-4972"
+          },
+		  "inDefinedTermSet": {
+          	"@id": "https://datacite-metadata-schema.readthedocs.io/en/4.7/appendices/appendix-1/contributorType/",
+            "@type": "DefinedTermSet",
+            "name": "contributorType",
+            "url": "https://datacite-metadata-schema.readthedocs.io/en/4.7/appendices/appendix-1/contributorType/"
+          },
+          "roleName": "Editor",
+          "url": "https://datacite-metadata-schema.readthedocs.io/en/4.7/appendices/appendix-1/contributorType/#editor"
+        },
+	    {
+          "@id": "https://datacite-metadata-schema.readthedocs.io/en/4.7/appendices/appendix-1/contributorType/#contactperson",
+          "@type": [
+          	"Role",
+            "DefinedTerm"
+          ],
+          "contributor": {
+            "@id": "https://orcid.org/0000-0001-6636-4972"           
+          },
+		  "inDefinedTermSet": {
+          	"@id": "https://datacite-metadata-schema.readthedocs.io/en/4.7/appendices/appendix-1/contributorType/"
+          },          
+          "roleName": "ContactPerson",
+          "url": "https://datacite-metadata-schema.readthedocs.io/en/4.7/appendices/appendix-1/contributorType/#contactperson"
+        }
+	]
+    },
+    "description": "The record contains information on input dataset usage and citation information from the WCRP Coupled Model Intercomparison Project Phase 6 (CMIP6) for the generation of figure 9.15 of the Sixth Assessment Report of Working Group I of the Intergovernmental Panel on Climate Change (IPCC AR6 WGI). CMIP6 data that were used as input to this figure follow the Data Reference Syntax. Persistent Identifiers (PIDs) for data identification (provenance) are available for individual datasets as Handle IDs. DOIs for data citation are available on the following dataset collections: CMIP6 DOIs contain all datasets provided by an Earth System model to a CMIP6 experiment. The data subsets of CMIP6 dataset collections used in the IPCC AR6 WGI have DOIs at this granularity of a model contribution to an experiment. The AR6 subset DOIs are included because they reside in a long-term preservation archive hosted by the IPCC Data Distribution Centre (DDC).\n\nThe uploaded human-readable csv file provides a list of datasets/Handle IDs used for the generation of this figure grouped by the corresponding dataset collections they belong to. The machine-actionable json-ld file describes the record as Complex Citation Object (see Agarwal et al., 2024, https://doi.org/10.5281/zenodo.14106602) in a preliminary standard, using the following vocabulary to specify the different functions of the contained Linked Digital Objects: Credit (input dataset collection to be cited/to which credit is to be assigned), Provenance (dataset contributing information to the generation of the DataProduct), archivedAt (dataset collection with long-term preservation), DigitalDocument (referenced papers containing further information), DataProduct (generated final dataset), ImageObject (visualization of the DataProduct), SoftwareSourceCode (software applied to generate the DataProduct), Chapter (IPCC AR6 WGI chapter in which the DataProduct is used/referenced).\n\nUse and cite this record when referring to the generation of IPCC WGI AR6 figure 9.15.",
+   	"license": {
+      "@id": "https://spdx.org/licenses/CC-BY-4.0", 
+      "@type": "CreativeWork",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "https://registry.identifiers.org/registry/spdx",
+        "url": "https://spdx.org/licenses/CC-BY-4.0",
+        "value": "spdx:CC-BY-4.0"
+      },
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://spdx.org/licenses/CC-BY-4.0"
+    },
+    "version": "20250306",
+    "keywords": [
+    	"IPCC AR6", 
+        "IPCC WGI AR6", 
+        "IPCC DDC", 
+        "climate", 
+        "provenance", 
+        "complex citation", 
+        "CMIP6", 
+        "Coupled Model Intercomparison Project Phase 6", 
+        "Sixth Assessment Report", 
+        "WGI", 
+        "Physical Science Basis", 
+        "figure 9.15"
+    ],
+    "inLanguage": "en",
+    "dateCreated": "2025-03-06",
+    "datePublished": "2025-03-06",
+    "@reverse": [
+      {
+        "citation": {
+            "@id": "https://doi.org/10.1017/9781009157896.011",
+            "@type": "Chapter",
+            "name": "IPCC AR6 WGI chapter 9",
+            "version": "AR6"
+        }
+      }
+    ],    
+    "hasPart": [
+	{
+	    "@id": "https://www.ipcc.ch/report/ar6/wg1/figures/chapter-9/figure-9-15",
+	    "@type": "ImageObject",
+	    "description": "RCO includes this created, not to be credited research product",
+	    "isPartOf": "https://doi.org/10.1017/9781009157896.011",
+	    "creditText": "https://doi.org/10.1017/9781009157896.011"
+	},
+    {
+      "@id": "https://doi.org/10.5281/zenodo.5217365",
+      "@type": "SoftwareSourceCode"
+    },
+    {
+      "@id": "https://github.com/IPCC-WG1/Chapter-9/tree/v.1.0/Plotting_code_and_data/Fig9_15_Antarctic_SI",
+      "@type": "SoftwareSourceCode"
+    },
+    {
+      "@id": "https://doi.org/10.5285/65c832a5eeda4ed7a9b0a8af6cf5058d",
+      "@type": "Dataset"
+    }
+    ],
+    "citation": {
+      "@list": [
+      {
+	    "@id": "https://doi.org/10.26050/WDCC/AR6.C6CMARTEhi",
+        "@type": "Dataset",
+	    "name": "CMIP6.CMIP.AS-RCEC.TaiESM1.historical",
+	    "creditText": "https://doi.org/10.26050/WDCC/AR6.C6CMARTEhi",
+	    "hasPart": [
+		{
+		    "@id": "https://hdl.handle.net/21.14100/1998f277-44f4-308c-af59-3e3bb67213c7",
+            "@type": "Dataset",
+		    "name": "CMIP6.CMIP.AS-RCEC.TaiESM1.historical.r1i1p1f1.Amon.tas.gn.v20200218"
+		},
+		{
+		    "@id": "https://hdl.handle.net/21.14100/8cae8809-0544-311a-865a-4aad1024c209",
+            "@type": "Dataset",
+		    "name": "CMIP6.CMIP.AS-RCEC.TaiESM1.historical.r1i1p1f1.SImon.siconc.gn.v20200218"
+		},
+		{
+		    "@id": "https://hdl.handle.net/21.14100/5f22bd2a-2ef3-38fb-89a5-2121fae7c09b",
+            "@type": "Dataset",
+		    "name": "CMIP6.CMIP.AS-RCEC.TaiESM1.historical.r1i1p1f1.SImon.siconc.gn.v20200630"
+		}]
+      },
+      {
+	    "@type": "Dataset",
+	    "name": "CMIP6.CMIP.AWI.AWI-CM-1-1-MR.historical",
+	    "@id": "https://doi.org/10.26050/WDCC/AR6.C6CMAWAWMhi",
+	    "creditText": "https://doi.org/10.26050/WDCC/AR6.C6CMAWAWMhi",
+	    "hasPart": [
+		  {
+            "@id": "https://hdl.handle.net/21.14100/e401cf38-1abf-37dd-af92-07e7da0b43c4",
+            "@type": "Dataset",
+            "name": "CMIP6.CMIP.AWI.AWI-CM-1-1-MR.historical.r1i1p1f1.Amon.tas.gn.v20200720"
+		  },
+		  {
+            "@id": "https://hdl.handle.net/21.14100/b8bf9125-233f-33e3-97dd-05254b5f40bf",
+            "@type": "Dataset",
+            "name": "CMIP6.CMIP.AWI.AWI-CM-1-1-MR.historical.r1i1p1f1.SImon.siarean.gn.v20181218"
+		  },
+		  {
+            "@id": "https://hdl.handle.net/21.14100/2a2d9422-bee1-34a3-99ff-2ebd205695c2",
+            "@type": "Dataset",
+            "name": "CMIP6.CMIP.AWI.AWI-CM-1-1-MR.historical.r1i1p1f1.SImon.siareas.gn.v20181218"
+		  },
+		  {
+            "@id": "https://hdl.handle.net/21.14100/c545502f-a600-399d-aa96-2932179a9140",
+            "@type": "Dataset",
+            "name": "CMIP6.CMIP.AWI.AWI-CM-1-1-MR.historical.r2i1p1f1.Amon.tas.gn.v20200720"
+		  },
+		  {
+            "@id": "https://hdl.handle.net/21.14100/d711dc56-4a95-3b69-9064-4a212d43adb6",
+            "@type": "Dataset",
+            "name": "CMIP6.CMIP.AWI.AWI-CM-1-1-MR.historical.r2i1p1f1.SImon.siarean.gn.v20181218"
+		  },
+		  {
+            "@id": "https://hdl.handle.net/21.14100/c1a9e723-b0b8-35e5-b668-02e10143ee72",
+            "@type": "Dataset",
+            "name": "CMIP6.CMIP.AWI.AWI-CM-1-1-MR.historical.r2i1p1f1.SImon.siareas.gn.v20181218"
+		  },
+		  {
+            "@id": "https://hdl.handle.net/21.14100/c9672370-bc48-368f-9a78-647ecaafd0f3",
+            "@type": "Dataset",
+            "name": "CMIP6.CMIP.AWI.AWI-CM-1-1-MR.historical.r3i1p1f1.Amon.tas.gn.v20200720"
+		  },
+		  {
+            "@id": "https://hdl.handle.net/21.14100/da9199f8-41fe-32ba-a006-f61ed226f1b2",
+            "@type": "Dataset",
+            "name": "CMIP6.CMIP.AWI.AWI-CM-1-1-MR.historical.r3i1p1f1.SImon.siarean.gn.v20181218"
+		  },
+		  {
+            "@id": "https://hdl.handle.net/21.14100/500dfed3-e7a1-3d15-8056-f1c76c44ecb4",
+            "@type": "Dataset",
+            "name": "CMIP6.CMIP.AWI.AWI-CM-1-1-MR.historical.r3i1p1f1.SImon.siareas.gn.v20181218"
+		  },
+		  {
+            "@id": "https://hdl.handle.net/21.14100/947087b9-4b1c-388c-8cc2-17cf0c8d4444",
+            "@type": "Dataset",
+            "name": "CMIP6.CMIP.AWI.AWI-CM-1-1-MR.historical.r4i1p1f1.Amon.tas.gn.v20200720"
+		  },
+		  {
+            "@id": "https://hdl.handle.net/21.14100/63049156-6415-381b-b577-743095320376",
+            "@type": "Dataset",
+            "name": "CMIP6.CMIP.AWI.AWI-CM-1-1-MR.historical.r4i1p1f1.SImon.siarean.gn.v20181218"
+		  },
+		  {
+            "@id": "https://hdl.handle.net/21.14100/897779c1-5553-31f6-ba20-c0785afdb8db",
+            "@type": "Dataset",
+            "name": "CMIP6.CMIP.AWI.AWI-CM-1-1-MR.historical.r4i1p1f1.SImon.siareas.gn.v20181218"
+		  }]
+        },
+        {
+          "@id": "https://hdl.handle.net/21.14100/067361c2-efb8-3014-85d1-cc4fff6ab7f9",
+          "@type": "Dataset",
+          "name": "CMIP6.CMIP.AWI.AWI-CM-1-1-MR.historical.r5i1p1f1.Amon.tas.gn.v20200720"
+        },
+        {
+          "@id": "https://hdl.handle.net/21.14100/102fd91a-4d54-3636-8142-b2d56c2e0b5c",
+          "@type": "Dataset",
+          "name": "CMIP6.CMIP.AWI.AWI-CM-1-1-MR.historical.r5i1p1f1.SImon.siarean.gn.v20181218" 
+        },
+        {
+          "@id": "https://hdl.handle.net/21.14100/2fe80400-0a16-36db-8b7b-ad9c3e483413",
+          "@type": "Dataset",
+          "name": "CMIP6.CMIP.AWI.AWI-CM-1-1-MR.historical.r5i1p1f1.SImon.siareas.gn.v20181218"          
+        },
+        {
+          "@id": "https://doi.org/10.26050/WDCC/AR6.C6CMAWAE1hi",
+          "@type": "Dataset",
+          "name": "CMIP6.CMIP.AWI.AWI-ESM-1-1-LR.historical",
+          "creditText": "https://doi.org/10.26050/WDCC/AR6.C6CMAWAE1hi",
+          "hasPart": [
+            {
+              "@id": "https://hdl.handle.net/21.14100/9645c78f-01b8-3ddd-babb-5d3cdcfd956e",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.AWI.AWI-ESM-1-1-LR.historical.r1i1p1f1.Amon.tas.gn.v20200212"          
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/ccb41a2e-2141-370e-adae-32ccb1f0594e",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.AWI.AWI-ESM-1-1-LR.historical.r1i1p1f1.SImon.siconc.gn.v20200212"
+            }
+          ]
+        },
+        {
+          "@id": "https://doi.org/10.26050/WDCC/AR6.C6CMBCBCMhi",
+          "@type": "Dataset",
+          "name": "CMIP6.CMIP.BCC.BCC-CSM2-MR.historical",
+          "creditText": "https://doi.org/10.26050/WDCC/AR6.C6CMBCBCMhi",
+          "hasPart": [
+            {
+              "@id": "https://hdl.handle.net/21.14100/d362a7a6-d54e-3924-87c6-a73bf1f0523c",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.BCC.BCC-CSM2-MR.historical.r1i1p1f1.Amon.tas.gn.v20181126"          
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/d669dc5b-2eeb-311f-9f6f-4592a2208d61",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.BCC.BCC-CSM2-MR.historical.r1i1p1f1.SIday.siconc.gn.v20181127"          
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/b64f773e-7ca7-3c31-a737-bae2719cc039",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.BCC.BCC-CSM2-MR.historical.r2i1p1f1.Amon.tas.gn.v20181115"          
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/dbb31afe-2cc6-32be-8804-599c7a425e03",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.BCC.BCC-CSM2-MR.historical.r2i1p1f1.SIday.siconc.gn.v20181127"         
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/6592934f-d0b7-3897-870e-818b3d0293c8",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.BCC.BCC-CSM2-MR.historical.r3i1p1f1.Amon.tas.gn.v20181119"          
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/ec09e27d-d70a-31dc-a658-18b1ec09e547",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.BCC.BCC-CSM2-MR.historical.r3i1p1f1.SIday.siconc.gn.v20181127"          
+            }
+          ]
+        },
+        {
+          "@id": "https://doi.org/10.26050/WDCC/AR6.C6CMBCBEhi",
+          "@type": "Dataset",
+          "name": "CMIP6.CMIP.BCC.BCC-ESM1.historical",
+          "creditText": "https://doi.org/10.26050/WDCC/AR6.C6CMBCBEhi",
+          "hasPart": [
+            {
+              "@id": "https://hdl.handle.net/21.14100/83decbf4-3ad3-3483-a607-bf8a9d1cd820",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.BCC.BCC-ESM1.historical.r1i1p1f1.Amon.tas.gn.v20181214"          
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/e05e69aa-eb7c-35a6-8565-963a3063507b",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.BCC.BCC-ESM1.historical.r1i1p1f1.SIday.siconc.gn.v20181202"        
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/e5e1cdb3-2740-3772-9748-09e6ec7cec67",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.BCC.BCC-ESM1.historical.r2i1p1f1.Amon.tas.gn.v20181214"         
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/3af10768-1451-3435-8673-86b8b854a790",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.BCC.BCC-ESM1.historical.r2i1p1f1.SIday.siconc.gn.v20181130"        
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/b4f057b8-aacd-3cf0-9371-80e49caded37",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.BCC.BCC-ESM1.historical.r3i1p1f1.Amon.tas.gn.v20181214"          
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/a7c4269a-1601-3727-8d0a-a029b70299f4",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.BCC.BCC-ESM1.historical.r3i1p1f1.SIday.siconc.gn.v20181130"         
+            }
+          ]
+        },
+        {
+          "@id": "https://doi.org/10.26050/WDCC/AR6.C6CMCAMCC0hi",
+          "@type": "Dataset",
+          "name": "CMIP6.CMIP.CAMS.CAMS-CSM1-0.historical",
+          "creditText": "https://doi.org/10.26050/WDCC/AR6.C6CMCAMCC0hi",
+          "hasPart": [
+            {
+              "@id": "https://hdl.handle.net/21.14100/356e404c-5f64-3aa1-841e-86977f60fcba",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.CAMS.CAMS-CSM1-0.historical.r1i1p1f1.Amon.tas.gn.v20190708"         
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/9f31d527-abb9-36c9-9ec4-8331e32aec39",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.CAMS.CAMS-CSM1-0.historical.r1i1p1f1.SImon.siconc.gn.v20190708"          
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/20116fce-4719-38f0-b018-e1057e9549cb",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.CAMS.CAMS-CSM1-0.historical.r1i1p1f2.Amon.tas.gn.v20191106"          
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/d1fb99f4-d938-376d-9794-b7d06a749cb9",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.CAMS.CAMS-CSM1-0.historical.r1i1p1f2.SImon.siconc.gn.v20191106"          
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/709f1634-db73-3de0-927b-d7b4369427e3",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.CAMS.CAMS-CSM1-0.historical.r2i1p1f1.Amon.tas.gn.v20190829"
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/805720aa-750e-3c04-b77b-7ac9511659ef",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.CAMS.CAMS-CSM1-0.historical.r2i1p1f1.SImon.siconc.gn.v20190829"          
+            }
+          ]
+        },
+        {
+          "@id": "https://doi.org/10.26050/WDCC/AR6.C6CMCASCE0hi",
+          "@type": "Dataset",
+          "name": "CMIP6.CMIP.CAS.CAS-ESM2-0.historical",
+          "creditText": "https://doi.org/10.26050/WDCC/AR6.C6CMCASCE0hi",
+           "hasPart": [
+            {
+              "@id": "https://hdl.handle.net/21.14100/ce2d3884-0538-3e69-852d-ad4ccb4d743e",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.CAS.CAS-ESM2-0.historical.r1i1p1f1.Amon.tas.gn.v20200302"          
+            }
+          ]
+        },
+        {
+          "@id": "https://doi.org/10.26050/WDCC/AR6.C6CMCASFFhi",
+          "@type": "Dataset",
+          "name": "CMIP6.CMIP.CAS.FGOALS-f3-L.historical",
+          "creditText": "https://doi.org/10.26050/WDCC/AR6.C6CMCASFFhi",
+          "hasPart": [
+            {
+              "@id": "https://hdl.handle.net/21.14100/995f9482-00ba-3e8f-9d98-d007b6a5f80d",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.CAS.FGOALS-f3-L.historical.r1i1p1f1.Amon.tas.gr.v20190927"        
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/9d3b7513-ca56-312f-9b06-ef8e7c42c90f",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.CAS.FGOALS-f3-L.historical.r1i1p1f1.SImon.siconc.gn.v20191031"          
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/b8e9cda5-d8c0-3dbf-aa83-81fb66d85c80",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.CAS.FGOALS-f3-L.historical.r2i1p1f1.Amon.tas.gr.v20190927"          
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/5fcb79cf-8b80-3488-97eb-02cfde383279",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.CAS.FGOALS-f3-L.historical.r2i1p1f1.SImon.siconc.gn.v20191031"          
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/273f4a75-c0ba-3d70-af70-833955a0a9db",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.CAS.FGOALS-f3-L.historical.r3i1p1f1.Amon.tas.gr.v20190927"         
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/b4fb7fcd-7a8a-3910-9de7-1f4fcb811f3e",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.CAS.FGOALS-f3-L.historical.r3i1p1f1.SImon.siconc.gn.v20191031"         
+            }
+          ]
+        },
+        {
+          "@id": "https://doi.org/10.26050/WDCC/AR6.C6CMCASFGOhi",
+          "@type": "Dataset",
+          "name": "CMIP6.CMIP.CAS.FGOALS-g3.historical",
+          "creditText": "https://doi.org/10.26050/WDCC/AR6.C6CMCASFGOhi",
+          "hasPart": [
+            {
+              "@id": "https://hdl.handle.net/21.14100/015eb827-d405-3332-8533-1eacdfd79d2c",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.CAS.FGOALS-g3.historical.r1i1p1f1.Amon.tas.gn.v20190818"         
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/329f4ab8-2c97-3899-a7c6-d96add9f5c86",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.CAS.FGOALS-g3.historical.r1i1p1f1.SImon.siconc.gn.v20191029"         
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/6b4dfad5-474f-355f-97f6-caa8a0b868fd",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.CAS.FGOALS-g3.historical.r2i1p1f1.Amon.tas.gn.v20190828"         
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/b9830d2d-86f6-30ed-89cd-83da5eb18354",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.CAS.FGOALS-g3.historical.r3i1p1f1.Amon.tas.gn.v20190827"         
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/d46ef13a-e15f-39ac-b1a2-0d992816e024",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.CAS.FGOALS-g3.historical.r4i1p1f1.Amon.tas.gn.v20191027"         
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/cb3c529d-f648-332a-abe5-8ae084263873",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.CAS.FGOALS-g3.historical.r5i1p1f1.Amon.tas.gn.v20200411"          
+            },
+            {
+              "@id": "https://hdl.handle.net/21.14100/baa1269a-33f2-3c27-8c9d-8bd2c7140515",
+              "@type": "Dataset",
+              "name": "CMIP6.CMIP.CAS.FGOALS-g3.historical.r6i1p1f1.Amon.tas.gn.v20200411"          
+            }
+          ]
+        },
+        {
+          "@id": "https://doi.org/10.26050/WDCC/AR6.C6SPUAMUs245",
+          "@type": "Dataset",
+          "name": "CMIP6.ScenarioMIP.UA.MCM-UA-1-0.ssp245",
+          "creditText": "https://doi.org/10.26050/WDCC/AR6.C6SPUAMUs245",
+          "hasPart": [
+            {
+              "@id": "https://hdl.handle.net/21.14100/ce6f7e43-faa6-3d1d-a8b6-ab0db2a06713",
+              "@type": "Dataset",
+              "name": "CMIP6.ScenarioMIP.UA.MCM-UA-1-0.ssp245.r1i1p1f2.Amon.tas.gn.v20190731"          
+            }
+          ]
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.7684260",
+          "@type": "DigitalDocument"
+        },
+        {
+          "@id": "https://doi.org/10.5194/gmd-9-1937-2016",
+          "@type": "ScholarlyArticle"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.14106602",
+          "@type": "DigitalDocument"
+        }
+    ]
+  },
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "https://registry.identifiers.org/registry/doi",
+    "url": "https://doi.org/10.5281/zenodo.14986528",
+    "value": "doi:10.5281/zenodo.14986528"            
+  },
+  "isAccessibleForFree": true,
+  "isBasedOn": {
+    "@id": "https://doi.org/10.5281/zenodo.14986528",
+    "@type": "Collection",
+    "additionalType": "ResearchCitationObject"
+  },
+  "mentions": [
+    {
+	  "@id": "https://digital.csic.es/handle/10261/xxxxx",
+	  "@type": "SoftwareApplication",
+	  "dcterms:conformsTo": "http://metaclip.org/datasource/datasource.owl",
+	  "additionalType": "Workflow"
+    }
+  ],
+  "name": "CMIP6 input data usage information for IPCC WGI AR6 figure 9.15",
+  "prov:wasDerivedFrom": {
+    "@id": "https://doi.org/10.5281/zenodo.14986528",
+    "@type": "Collection",
+    "additionalType": "ResearchCitationObject"
+  },  
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "subjectOf": {
+    "@id": "https://zenodo.org/records/14986528",
+    "@type": "DataDownload",
+    "additionalType": "dcat:CatalogRecord",
+    "dcterms:conformsTo": "https://www.rcoschema.org/v1.0/jsonld",
+    "encodingFormat": "application/ld+json",
+    "name": "RCOv1.0"
+  },  
+  "provider": {
+    "@type": "Organization",
+    "name": "datacite"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  }  
+}
